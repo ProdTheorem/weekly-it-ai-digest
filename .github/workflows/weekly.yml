@@ -1,0 +1,21 @@
+name: Weekly digest
+
+# Disabled until the pipeline works. Uncomment the schedule to enable.
+on:
+  workflow_dispatch:
+  # schedule:
+  #   - cron: "0 7 * * 1"   # Mondays 07:00 UTC
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python -m src.main
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          EMAIL_API_KEY: ${{ secrets.EMAIL_API_KEY }}

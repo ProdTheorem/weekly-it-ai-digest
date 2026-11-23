@@ -1,0 +1,7 @@
+# Add RSS feeds or APIs here. Start with 3.
+sources:
+  - name: Example Source
+    url: https://example.com/feed.xml
+    type: rss
+    topic: ai
+    active: false

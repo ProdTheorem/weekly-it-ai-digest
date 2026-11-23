@@ -1,0 +1,6 @@
+feedparser
+requests
+pyyaml
+python-dotenv
+anthropic
+pytest
