@@ -10,6 +10,7 @@ src/process    dedupe, rank, summarize
 src/build      render the issue
 src/deliver    send it
 src/db         schema and queries
+src/viewer     local read-only page for browsing articles (dev tool)
 templates/     email and card layouts
 data/          local database (gitignored)
 ```

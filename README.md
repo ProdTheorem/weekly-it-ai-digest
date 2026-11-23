@@ -27,6 +27,9 @@ python -m src.db.init_db
 python -m src.main
 ```
 
+To browse the collected articles and their text, run `python -m src.viewer` and open
+http://127.0.0.1:8000.
+
 ## Roadmap
 
 - [ ] Collect articles from 3 sources
