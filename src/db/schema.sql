@@ -14,6 +14,8 @@ CREATE TABLE IF NOT EXISTS articles (
     url TEXT NOT NULL UNIQUE,
     published_at TEXT,
     text TEXT,
+    -- NULL = page not fetched yet, then 'ok', 'blocked' or 'failed'
+    text_status TEXT,
     collected_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP
 );
 
