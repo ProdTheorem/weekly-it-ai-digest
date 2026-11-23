@@ -2,10 +2,13 @@
 
 Each step is added one feature at a time (see README roadmap).
 """
+from src.collect.rss import collect
 
 
 def main() -> None:
-    print("Pipeline not implemented yet. Next step: src/collect.")
+    for name, count in collect().items():
+        print(f"{name}: {count} new articles")
+    print("Next steps not implemented yet: process, build, deliver.")
 
 
 if __name__ == "__main__":
