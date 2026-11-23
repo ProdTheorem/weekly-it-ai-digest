@@ -1,7 +1,19 @@
-# Add RSS feeds or APIs here. Start with 3.
+# Feeds to collect from. Set active: false to pause one.
 sources:
-  - name: Example Source
-    url: https://example.com/feed.xml
+  - name: Hacker News (front page)
+    url: https://news.ycombinator.com/rss
+    type: rss
+    topic: general
+    active: true
+
+  - name: The Verge (Tech)
+    url: https://www.theverge.com/rss/tech/index.xml
+    type: rss
+    topic: general
+    active: true
+
+  - name: MIT Technology Review (AI)
+    url: https://www.technologyreview.com/topic/artificial-intelligence/feed
     type: rss
     topic: ai
-    active: false
+    active: true
